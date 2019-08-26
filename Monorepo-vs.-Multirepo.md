@@ -1,10 +1,12 @@
 With multirepo, each book/project gets it's own repository. With monorepo, a single repository contains all content for all books and projects.
 
+
 Multirepo Advantages
 ---------------------
-- Each book/project is independent of changes made to other books. If a piece of code is corrected, you don't need to take the fix until you're ready to address it.
+- Each book/project is independent of changes made to other books. If a piece of similar code is corrected in another book or project, you don't need to take the fix in a different book until you're ready to address it.
 
 Monorepo Advantages
 --------------------
-- Shared resources such as release tools, book CSS, Markdown scripts, project documents and so forth must be copied to each repository.
+- Shared resources such as release tools, book CSS, Markdown scripts, project documents and so forth have a single source, and need not be copied+added+committed+pushed+PR'd to multiple locations.
 - To get the entire suite, you only need to clone a single repo, or download a single package.
+- The project gets a clear common version number.

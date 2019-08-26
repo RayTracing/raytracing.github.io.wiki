@@ -1,1 +1,1 @@
-Welcome to the raytracing.github.io wiki!
+Welcome to the Raytracing In One Weekend wiki. At this stage, our wiki is more of an open notebook as we develop the GitHub project. Any organization you find is purely accidental.

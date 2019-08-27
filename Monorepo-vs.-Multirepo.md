@@ -11,5 +11,6 @@ Monorepo Advantages
 - Shared resources such as release tools, book CSS, Markdown scripts, project documents and so forth have a single source, and need not be copied+added+committed+pushed+PR'd to multiple locations.
 - To get the entire suite, you only need to clone a single repo, or download a single package.
 - The project gets a clear common version number.
+- Getting the latest versions is accomplished with a single `git pull`, rather than having to go to multiple clones to pull from each.
 - Book URL: https://raytracing.github.io/InOneWeekend/ (if monorepo is `raytracing.github.io`, subdir `InOneWeekend`)
 - Book URL: https://raytracing.github.io/RayTracing/InOneWeekend (if monorepo is `RayTracing`)

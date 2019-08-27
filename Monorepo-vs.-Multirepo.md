@@ -4,9 +4,12 @@ With multirepo, each book/project gets it's own repository. With monorepo, a sin
 Multirepo Advantages
 ---------------------
 - Each book/project is independent of changes made to other books. If a piece of similar code is corrected in another book or project, you don't need to take the fix in a different book until you're ready to address it.
+- Book URL: https://github.com/raytracing/InOneWeekend/
 
 Monorepo Advantages
 --------------------
 - Shared resources such as release tools, book CSS, Markdown scripts, project documents and so forth have a single source, and need not be copied+added+committed+pushed+PR'd to multiple locations.
 - To get the entire suite, you only need to clone a single repo, or download a single package.
 - The project gets a clear common version number.
+- Book URL: https://raytracing.github.io/InOneWeekend/ (if monorepo is `raytracing.github.io`)
+- Book URL: https://github.com/raytracing/raytracing/InOneWeekend (if monorepo is `raytracing`)

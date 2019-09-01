@@ -1,4 +1,19 @@
+Lots of readers have shared their implementations from the Ray Tracing In One Weekend series. Feel
+free to add your own!
+
+
+Ray Tracing in One Weekend
+===========================
 - **C#** -- https://github.com/ronnieholm/Ray-tracing-in-one-weekend-CSharp
 - **Kotlin** -- https://github.com/time4tea/raytrace-in-a-weekend-kotlin
 - **Rust** -- https://github.com/Nelarius/weekend-raytracer-rust
 - **Zig** -- https://github.com/Nelarius/weekend-raytracer-zig
+
+
+Ray Tracing: The Next Week
+===========================
+
+
+Ray Tracing: The Rest Of Your Life
+===================================
+

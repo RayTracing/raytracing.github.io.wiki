@@ -4,7 +4,7 @@ As living documents, there is always more polish and more refinement that can be
 
 This can get in the way of expanding the series. There are unquestionably many--a seemingly uncountable number of--ways that the series can be appended, expanded, and iterated.
 
-Looking to the future of its development, we have decided to collate all previously existing suggestions for expansion. This is an area of the book that could use some polish (other one!).
+Looking to the future of its development, we have decided to collate all previously existing suggestions for expansion. This is an area of the book that could use some polish (another one!).
 
 As an example, the final chapter of _Ray Tracing in One Weekend_ is entitled "Where Next?" and contains a list of possible places to take your newly formed raytracer.
 

@@ -1,4 +1,4 @@
-# Aggregation of Possible Next Steps
+# Motivation
 
 As living documents, there is always more polish and more refinement that can be achieved in the existing _Ray Tracing_ books.
 
@@ -17,3 +17,36 @@ Adding to this complexity, the books launched with a blogspot in tandem. http://
 At present, the complexity of this collection leads the author to be unable to recommend following any of the suggestions.
 
 The wiki contained here is an attempt to wrangle all of these suggestions into a single moldable document, with the aim of redesigning this aspect of the series.
+
+# A Summary of the Existing Data 
+
+## _Ray Tracing in One Weekend_: Where Next?
+
+1. Adding lights explicitly: Sending shadow rays to lights
+2. Adding lights implicitly: Making objects emit light
+    - Bias scattered rays toward lights, down-weighting those rays to cancel out the bias
+    - Peter Shirley's preference (in the minority)
+3. Adding triangles
+4. Adding surface textures
+5. Adding solid textures
+    - Ken Perlin's code is online
+    - Andrew Kensler has more at his blog
+6. Adding Volumes and Media
+    -  Probabilistic intersections based on density
+7. Parallelism
+    - Run _N_ copies of code on _N_ cores with different random seeds. Average the results
+
+## _Ray Tracing: The Rest of Your Life_: The Rest of Your Life
+
+- Explore Monte Carlo Methods
+  - Bidirectional path tracing
+  - Metropolis algorithm
+- Movie renderers
+  - Look at papers out of studios
+  - Look at papers out of Solid Angle
+- High-performance ray tracing
+  - Look at papers from Intel
+  - Look at papers from Nvidia
+- Hard-core Physically Based Renderers: Convert from RBB rendering to spectral rendering
+  - Each ray has a unique random wavelength
+- Add a glossy BRDF model

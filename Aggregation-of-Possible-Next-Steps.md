@@ -152,9 +152,9 @@ http://in1weekend.blogspot.com/2016/03/ray-tracing-rest-of-your-life.html
 - Chapter 6: Ortho-normal bases
   - Quickly generate ortho-normal bases: https://orbit.dtu.dk/en/publications/building-an-orthonormal-basis-from-a-3d-unit-vector-without-norma
 
-_Physically Based Rendering_, Pharr et al.: http://www.pbr-book.org/
-_Advanced Global Illumination_, 2nd Ed, Dutre et al.
-_Principles of Digital Image Synthesis_, Glassner: http://www.realtimerendering.com/blog/principles-of-digital-image-synthesis-now-free-for-download/
-_High Dynamic Range Imaging: Acquisition, Display, and Image-Based Lighting_, 2nd Ed, Reingard et al.
-_An Introduction to Ray Tracing_, Glassner: http://www.realtimerendering.com/blog/an-introduction-to-ray-tracing-is-now-free-for-download/
-_Realistic Image Synthesis Using Photon Mapping_, Jensen
+- _Physically Based Rendering_, Pharr et al.: http://www.pbr-book.org/
+- _Advanced Global Illumination_, 2nd Ed, Dutre et al.
+- _Principles of Digital Image Synthesis_, Glassner: http://www.realtimerendering.com/blog/principles-of-digital-image-synthesis-now-free-for-download/
+- _High Dynamic Range Imaging: Acquisition, Display, and Image-Based Lighting_, 2nd Ed, Reingard et al.
+- _An Introduction to Ray Tracing_, Glassner: http://www.realtimerendering.com/blog/an-introduction-to-ray-tracing-is-now-free-for-download/
+- _Realistic Image Synthesis Using Photon Mapping_, Jensen

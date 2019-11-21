@@ -116,6 +116,8 @@ http://in1weekend.blogspot.com/2016/01/ray-tracing-in-one-weekend.html
     - Disney: http://www.disneyanimation.com/technology/innovations/hyperion
     - Pixar: http://graphics.pixar.com/library/
     - Solid Angle: https://www.arnoldrenderer.com/arnold/research/
+  - Make it fast
+    - https://www.highperformancegraphics.org
 
 ## In One Weekend Blogspot: _Ray Tracing: the Next Week_
 http://in1weekend.blogspot.com/2016/01/ray-tracing-second-weekend.html

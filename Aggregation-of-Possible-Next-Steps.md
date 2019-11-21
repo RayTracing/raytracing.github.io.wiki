@@ -50,3 +50,36 @@ The wiki contained here is an attempt to wrangle all of these suggestions into a
 - Hard-core Physically Based Renderers: Convert from RBB rendering to spectral rendering
   - Each ray has a unique random wavelength
 - Add a glossy BRDF model
+
+## In One Weekend Blogspot: _Ray Tracing in One Weekend_
+http://in1weekend.blogspot.com/2016/01/ray-tracing-in-one-weekend.html
+
+### Body
+- Read Turner Whitted's seminal 1980 ray tracing paper
+- Chapter 0: Overview
+  - _Fundamentals of Computer Graphics_, 4th Ed, Marschner and Shirley
+  - _The Graphics Codex_, Mcguire
+  - _Real-Time Rendering_, 4th Ed, Akenine-Möller et al.
+  - _Computer Graphics: Principles and Practice_, 3rd Ed, Hughes et al.
+- Chapter 1: Output an image
+  - https://github.com/nothings/stb/blob/master/stb_image.h
+  - _High Dynamic Range Imaging: Acquisition, Display, and Image-Based Lighting_, 2nd Ed, Reingard et al.
+- Chapter 2: 
+  - 
+
+### Comments
+
+## In One Weekend Blogspot: _Ray Tracing: the Next Week_
+http://in1weekend.blogspot.com/2016/01/ray-tracing-second-weekend.html
+
+### Blog
+
+### Comments
+
+## In One Weekend Blogspot: _Ray Tracing: The Rest of Your Life_
+http://in1weekend.blogspot.com/2016/03/ray-tracing-rest-of-your-life.html
+
+### Blog
+
+### Comments
+

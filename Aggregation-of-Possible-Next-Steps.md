@@ -54,7 +54,6 @@ The wiki contained here is an attempt to wrangle all of these suggestions into a
 ## In One Weekend Blogspot: _Ray Tracing in One Weekend_
 http://in1weekend.blogspot.com/2016/01/ray-tracing-in-one-weekend.html
 
-### Body
 - Read Turner Whitted's seminal 1980 ray tracing paper
 - Chapter 0: Overview
   - _Fundamentals of Computer Graphics_, 4th Ed, Marschner and Shirley
@@ -118,19 +117,17 @@ http://in1weekend.blogspot.com/2016/01/ray-tracing-in-one-weekend.html
     - Pixar: http://graphics.pixar.com/library/
     - Solid Angle: https://www.arnoldrenderer.com/arnold/research/
 
-### Comments
-
 ## In One Weekend Blogspot: _Ray Tracing: the Next Week_
 http://in1weekend.blogspot.com/2016/01/ray-tracing-second-weekend.html
 
-### Blog
+### Body
 
 ### Comments
 
 ## In One Weekend Blogspot: _Ray Tracing: The Rest of Your Life_
 http://in1weekend.blogspot.com/2016/03/ray-tracing-rest-of-your-life.html
 
-### Blog
+### Body
 
 ### Comments
 

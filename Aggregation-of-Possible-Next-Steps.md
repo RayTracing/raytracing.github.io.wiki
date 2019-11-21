@@ -122,14 +122,29 @@ http://in1weekend.blogspot.com/2016/01/ray-tracing-in-one-weekend.html
 ## In One Weekend Blogspot: _Ray Tracing: the Next Week_
 http://in1weekend.blogspot.com/2016/01/ray-tracing-second-weekend.html
 
-### Body
-
-### Comments
+- Chapter 1: Motion Blur
+  - Introduced in 1984 by Rob Cook: https://artis.inrialpes.fr/Enseignement/TRSA/CookDistributed84.pdf
+- Chapter 2: A Bounding Volume Hierarchy (BVH)
+  - Use the Surface Area Heuristic (SAH)
+    - When choosing among potential partitions, the partition that minimizes the surface area of the sum of the volumes of the sub-trees is almost always good (and naively best)
+    - SAH-Build that cuts on the longest axis: http://psgraphics.blogspot.com/2016/03/a-simple-sah-bvh-build.html
+- Chapter 3: Solid Texture Mapping
+- Chapter 4: Perlin Noise
+  - Fantastic tool by Andrew Kensler that explains how it works: http://eastfarthing.com/blog/2015-04-21-noise/
+- Chapter 5: Image Texture Mapping
+- Chapter 6: Rectangles and Lights
+  - More efficient direct lighting can be implemented by 
+    - Sending shadow rays
+    - Importance sample by sending more rays toward lights
+- Chapter 7: Instances
+  - The more general implementation is transformation matrices
+    - Collapse all composite transforms into one matrix
+  - Surface normal scaling is a well-known gotcha
+- Chapter 8: Volumes
+  - A derivation of the ray-constant-medium intersection: http://psgraphics.blogspot.com/2013/11/scattering-in-constant-medium.html
+  - Add nonuniform densities: http://psgraphics.blogspot.com/2009/05/neat-trick-for-ray-collisions-in.html
 
 ## In One Weekend Blogspot: _Ray Tracing: The Rest of Your Life_
 http://in1weekend.blogspot.com/2016/03/ray-tracing-rest-of-your-life.html
 
-### Body
-
-### Comments
 

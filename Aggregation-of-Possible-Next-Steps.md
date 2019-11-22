@@ -47,7 +47,7 @@ The wiki contained here is an attempt to wrangle all of these suggestions into a
 - High-performance ray tracing
   - Look at papers from Intel
   - Look at papers from Nvidia
-- Hard-core Physically Based Renderers: Convert from RBB rendering to spectral rendering
+- Hard-core Physically Based Renderers: Convert from RGB rendering to spectral rendering
   - Each ray has a unique random wavelength
 - Add a glossy BRDF model
 

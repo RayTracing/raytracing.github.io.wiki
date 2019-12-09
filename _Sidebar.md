@@ -1,2 +1,3 @@
-- [[Platform and IDE-Specific Information]]
-- [[Strategy]]
+[[Platform and IDE-Specific Information]]
+
+[[Strategy]]

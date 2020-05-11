@@ -7,6 +7,7 @@ Ray Tracing in One Weekend
 - **C#** -- https://github.com/ronnieholm/Ray-tracing-in-one-weekend-CSharp
 - **Cuda** -- https://github.com/rogerallen/raytracinginoneweekendincuda (blog post: https://devblogs.nvidia.com/accelerated-ray-tracing-cuda/)
 - **Kotlin** -- https://github.com/time4tea/raytrace-in-a-weekend-kotlin
+- **OCaml** -- https://github.com/LesleyLai/ocamlpt
 - **Rust** -- https://github.com/Nelarius/weekend-raytracer-rust
 - **Zig** -- https://github.com/Nelarius/weekend-raytracer-zig
 - **Rayground** -- https://www.rayground.com/view/2hucHmtxldY

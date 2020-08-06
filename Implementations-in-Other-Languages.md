@@ -12,6 +12,7 @@ Ray Tracing in One Weekend
 - **TypeScript** -- https://github.com/ahuth/raytrace2
 - **Zig** -- https://github.com/Nelarius/weekend-raytracer-zig
 - **Rayground** -- https://www.rayground.com/view/2hucHmtxldY
+- **Ruby** -- https://github.com/Tarptaeya/path_tracer
 
 Ray Tracing: The Next Week
 ===========================

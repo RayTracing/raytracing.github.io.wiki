@@ -8,11 +8,12 @@ Ray Tracing in One Weekend
 - **Cuda** -- https://github.com/rogerallen/raytracinginoneweekendincuda (blog post: https://devblogs.nvidia.com/accelerated-ray-tracing-cuda/)
 - **Kotlin** -- https://github.com/time4tea/raytrace-in-a-weekend-kotlin
 - **OCaml** -- https://github.com/LesleyLai/ocamlpt
+- **Python** -- https://github.com/gkmngrgn/rayt/tree/master/rayt-python
+- **Rayground** -- https://www.rayground.com/view/2hucHmtxldY
+- **Ruby** -- https://github.com/Tarptaeya/path_tracer
 - **Rust** -- https://github.com/Nelarius/weekend-raytracer-rust, https://github.com/gkmngrgn/rayt/tree/master/rayt-rust
 - **TypeScript** -- https://github.com/ahuth/raytrace2
 - **Zig** -- https://github.com/Nelarius/weekend-raytracer-zig
-- **Rayground** -- https://www.rayground.com/view/2hucHmtxldY
-- **Ruby** -- https://github.com/Tarptaeya/path_tracer
 
 Ray Tracing: The Next Week
 ===========================

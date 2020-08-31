@@ -9,6 +9,7 @@ Ray Tracing in One Weekend
 - **Kotlin** -- https://github.com/time4tea/raytrace-in-a-weekend-kotlin
 - **OCaml** -- https://github.com/LesleyLai/ocamlpt
 - **Python** -- https://github.com/gkmngrgn/rayt/tree/master/rayt-python
+- **Python with numpy** -- https://github.com/alfiopuglisi/raytrace_weekend_numpy (jupyter notebook: https://github.com/alfiopuglisi/raytrace_weekend_numpy/blob/master/raytrace_weekend_numpy.ipynb)
 - **Rayground** -- https://www.rayground.com/view/2hucHmtxldY
 - **Ruby** -- https://github.com/Tarptaeya/path_tracer
 - **Rust** -- https://github.com/Nelarius/weekend-raytracer-rust, https://github.com/gkmngrgn/rayt/tree/master/rayt-rust

@@ -8,6 +8,7 @@ Ray Tracing in One Weekend
 - **Cuda** -- https://github.com/rogerallen/raytracinginoneweekendincuda (blog post: https://devblogs.nvidia.com/accelerated-ray-tracing-cuda/)
 - **Kotlin** -- https://github.com/time4tea/raytrace-in-a-weekend-kotlin
 - **OCaml** -- https://github.com/LesleyLai/ocamlpt
+- **OpenCL** -- https://github.com/D-K-E/opencl-raytracer-oneweekend
 - **Python** -- https://github.com/gkmngrgn/rayt/tree/master/rayt-python
 - **Python with numpy** -- https://github.com/alfiopuglisi/raytrace_weekend_numpy (jupyter notebook: https://github.com/alfiopuglisi/raytrace_weekend_numpy/blob/master/raytrace_weekend_numpy.ipynb)
 - **Rayground** -- https://www.rayground.com/view/2hucHmtxldY

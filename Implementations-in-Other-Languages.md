@@ -16,6 +16,7 @@ Ray Tracing in One Weekend
 - **Rust** -- https://github.com/Nelarius/weekend-raytracer-rust, https://github.com/gkmngrgn/rayt/tree/master/rayt-rust
 - **TypeScript** -- https://github.com/ahuth/raytrace2
 - **Zig** -- https://github.com/Nelarius/weekend-raytracer-zig
+- **C** -- https://github.com/Morozov-5F/raytracing-weekend
 
 Ray Tracing: The Next Week
 ===========================

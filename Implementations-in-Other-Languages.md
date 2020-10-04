@@ -13,7 +13,7 @@ Ray Tracing in One Weekend
 - **Python with numpy** -- https://github.com/alfiopuglisi/raytrace_weekend_numpy (jupyter notebook: https://github.com/alfiopuglisi/raytrace_weekend_numpy/blob/master/raytrace_weekend_numpy.ipynb)
 - **Rayground** -- https://www.rayground.com/view/2hucHmtxldY
 - **Ruby** -- https://github.com/Tarptaeya/path_tracer
-- **Rust** -- https://github.com/Nelarius/weekend-raytracer-rust, https://github.com/gkmngrgn/rayt/tree/master/rayt-rust
+- **Rust** -- https://github.com/Nelarius/weekend-raytracer-rust, https://github.com/gkmngrgn/rayt/tree/master/rayt-rust, https://github.com/akinnane/RayTracingInOneWeekend
 - **TypeScript** -- https://github.com/ahuth/raytrace2
 - **Zig** -- https://github.com/Nelarius/weekend-raytracer-zig
 - **C** -- https://github.com/Morozov-5F/raytracing-weekend

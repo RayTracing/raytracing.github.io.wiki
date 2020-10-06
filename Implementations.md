@@ -5,22 +5,23 @@ free to add your own!
 Ray Tracing in One Weekend
 ===========================
 - **C#** -- https://github.com/ronnieholm/Ray-tracing-in-one-weekend-CSharp
+- **C** -- https://github.com/Morozov-5F/raytracing-weekend
+- **C++** -- https://github.com/define-private-public/PSRayTracing
 - **Cuda** -- https://github.com/rogerallen/raytracinginoneweekendincuda (blog post: https://devblogs.nvidia.com/accelerated-ray-tracing-cuda/)
 - **Kotlin** -- https://github.com/time4tea/raytrace-in-a-weekend-kotlin
 - **OCaml** -- https://github.com/LesleyLai/ocamlpt
 - **OpenCL** -- https://github.com/D-K-E/opencl-raytracer-oneweekend
-- **Python** -- https://github.com/gkmngrgn/rayt/tree/master/rayt-python
 - **Python with numpy** -- https://github.com/alfiopuglisi/raytrace_weekend_numpy (jupyter notebook: https://github.com/alfiopuglisi/raytrace_weekend_numpy/blob/master/raytrace_weekend_numpy.ipynb)
+- **Python** -- https://github.com/gkmngrgn/rayt/tree/master/rayt-python
 - **Rayground** -- https://www.rayground.com/view/2hucHmtxldY
 - **Ruby** -- https://github.com/Tarptaeya/path_tracer
 - **Rust** -- https://github.com/Nelarius/weekend-raytracer-rust, https://github.com/gkmngrgn/rayt/tree/master/rayt-rust, https://github.com/akinnane/RayTracingInOneWeekend
 - **TypeScript** -- https://github.com/ahuth/raytrace2
 - **Zig** -- https://github.com/Nelarius/weekend-raytracer-zig
-- **C** -- https://github.com/Morozov-5F/raytracing-weekend
 
 Ray Tracing: The Next Week
 ===========================
-
+- **C++** -- https://github.com/define-private-public/PSRayTracing
 
 Ray Tracing: The Rest Of Your Life
 ===================================

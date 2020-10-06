@@ -1,6 +1,6 @@
 [[Home]]
 
-[[Implementations in Other Languages]]
+[[Implementations]]
 
 [[Platform and IDE-Specific Information]]
 

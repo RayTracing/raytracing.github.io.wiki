@@ -7,7 +7,7 @@ Ray Tracing in One Weekend
 - **C#** -- https://github.com/ronnieholm/Ray-tracing-in-one-weekend-CSharp
 - **C** -- https://github.com/Morozov-5F/raytracing-weekend
 - **C++** -- https://github.com/define-private-public/PSRayTracing
-- **Cuda** -- https://github.com/rogerallen/raytracinginoneweekendincuda (blog post: https://devblogs.nvidia.com/accelerated-ray-tracing-cuda/)
+- **Cuda** -- https://github.com/rogerallen/raytracinginoneweekendincuda (blog post: https://devblogs.nvidia.com/accelerated-ray-tracing-cuda/), https://github.com/D-K-E/cuda-raytracer
 - **Kotlin** -- https://github.com/time4tea/raytrace-in-a-weekend-kotlin
 - **OCaml** -- https://github.com/LesleyLai/ocamlpt
 - **OpenCL** -- https://github.com/D-K-E/opencl-raytracer-oneweekend
@@ -22,6 +22,7 @@ Ray Tracing in One Weekend
 Ray Tracing: The Next Week
 ===========================
 - **C++** -- https://github.com/define-private-public/PSRayTracing
+- **CUDA** -- https://github.com/D-K-E/cuda-raytracer
 
 Ray Tracing: The Rest Of Your Life
 ===================================

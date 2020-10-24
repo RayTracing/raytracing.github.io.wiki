@@ -8,6 +8,7 @@ Ray Tracing in One Weekend
 - **C** -- https://github.com/Morozov-5F/raytracing-weekend
 - **C++** -- https://github.com/define-private-public/PSRayTracing
 - **Cuda** -- https://github.com/rogerallen/raytracinginoneweekendincuda (blog post: https://devblogs.nvidia.com/accelerated-ray-tracing-cuda/), https://github.com/D-K-E/cuda-raytracer
+- **Go** -- https://github.com/i-am-g2/Tr
 - **Kotlin** -- https://github.com/time4tea/raytrace-in-a-weekend-kotlin
 - **OCaml** -- https://github.com/LesleyLai/ocamlpt
 - **OpenCL** -- https://github.com/D-K-E/opencl-raytracer-oneweekend

@@ -1,0 +1,6 @@
+- Review and clean up CHANGELOG.md
+- Update books' version information (top and bottom)
+- Update README.md
+- Merge to master
+- Tag master commit with new version
+- Announce

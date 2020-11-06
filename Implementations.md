@@ -7,6 +7,7 @@ Ray Tracing in One Weekend
 - **C#** -- https://github.com/ronnieholm/Ray-tracing-in-one-weekend-CSharp
 - **C** -- https://github.com/Morozov-5F/raytracing-weekend
 - **C++** -- https://github.com/define-private-public/PSRayTracing
+- **Clojure** -- https://github.com/Clojure2D/clojure2d-examples/tree/master/src/rt_in_weekend
 - **Cuda** -- https://github.com/rogerallen/raytracinginoneweekendincuda (blog post: https://devblogs.nvidia.com/accelerated-ray-tracing-cuda/), https://github.com/D-K-E/cuda-raytracer
 - **Go** -- https://github.com/i-am-g2/Tr
 - **Kotlin** -- https://github.com/time4tea/raytrace-in-a-weekend-kotlin

@@ -24,6 +24,7 @@ Ray Tracing in One Weekend
 
 Ray Tracing: The Next Week
 ===========================
+- **C** -- https://github.com/Morozov-5F/raytracing-weekend
 - **C++** -- https://github.com/define-private-public/PSRayTracing
 - **CUDA** -- https://github.com/D-K-E/cuda-raytracer
 

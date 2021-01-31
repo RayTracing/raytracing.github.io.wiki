@@ -21,6 +21,7 @@ Ray Tracing in One Weekend
 - **TypeScript** -- https://github.com/ahuth/raytrace2
 - **Zig** -- https://github.com/Nelarius/weekend-raytracer-zig
 - **Javascript** -- https://github.com/gurpreetsingh-exe/raytracer
+- **Lean 4** -- https://github.com/kmill/lean4-raytracer
 
 Ray Tracing: The Next Week
 ===========================

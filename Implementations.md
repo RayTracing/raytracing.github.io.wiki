@@ -17,7 +17,7 @@ Ray Tracing in One Weekend
 - **Python** -- https://github.com/gkmngrgn/rayt/tree/master/rayt-python
 - **Rayground** -- https://www.rayground.com/view/2hucHmtxldY
 - **Ruby** -- https://github.com/Tarptaeya/path_tracer
-- **Rust** -- https://github.com/Nelarius/weekend-raytracer-rust, https://github.com/gkmngrgn/rayt/tree/master/rayt-rust, https://github.com/akinnane/RayTracingInOneWeekend, https://github.com/viktorku/wort, https://github.com/POMMI3R/dasom-rs, https://github.com/navierr/ray-tracing-in-one-weekend-rs, https://github.com/nico-abram/rtweekend-rs, https://github.com/heyajulia/raytracer, https://github.com/anjinl/rust_one_weekend, https://github.com/garethkcjones/rays
+- **Rust** -- https://github.com/Nelarius/weekend-raytracer-rust, https://github.com/gkmngrgn/rayt/tree/master/rayt-rust, https://github.com/akinnane/RayTracingInOneWeekend, https://github.com/viktorku/wort, https://github.com/POMMI3R/dasom-rs, https://github.com/navierr/ray-tracing-in-one-weekend-rs, https://github.com/nico-abram/rtweekend-rs, https://github.com/heyajulia/raytracer, https://github.com/anjinl/rust_one_weekend, https://github.com/garethkcjones/rays, https://github.com/misterdanb/raytracinginrust (+ book)
 - **TypeScript** -- https://github.com/ahuth/raytrace2
 - **Zig** -- https://github.com/Nelarius/weekend-raytracer-zig
 - **Javascript** -- https://github.com/gurpreetsingh-exe/raytracer

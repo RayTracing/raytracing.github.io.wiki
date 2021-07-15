@@ -29,6 +29,7 @@ Ray Tracing: The Next Week
 - **C++** -- https://github.com/define-private-public/PSRayTracing
 - **CUDA** -- https://github.com/D-K-E/cuda-raytracer
 - **Rust** -- https://github.com/garethkcjones/rays, https://github.com/nya3jp/raytracing
+- **OCaml** -- https://github.com/MisakaCenter/RayTracer.ml
 
 Ray Tracing: The Rest Of Your Life
 ===================================

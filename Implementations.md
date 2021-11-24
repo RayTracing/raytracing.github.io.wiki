@@ -23,6 +23,7 @@ Ray Tracing in One Weekend
 - **Zig** -- https://github.com/Nelarius/weekend-raytracer-zig
 - **Javascript** -- https://github.com/gurpreetsingh-exe/raytracer
 - **Lean 4** -- https://github.com/kmill/lean4-raytracer
+- **PHP** -- https://github.com/phpia/raytracer
 
 Ray Tracing: The Next Week
 ===========================

@@ -24,6 +24,7 @@ Ray Tracing in One Weekend
 - **Javascript** -- https://github.com/gurpreetsingh-exe/raytracer
 - **Lean 4** -- https://github.com/kmill/lean4-raytracer
 - **PHP** -- https://github.com/phpia/raytracer
+- **Haskell** -- https://github.com/Viva-Lambda/rt-haskell/
 
 Ray Tracing: The Next Week
 ===========================
@@ -32,7 +33,9 @@ Ray Tracing: The Next Week
 - **CUDA** -- https://github.com/D-K-E/cuda-raytracer
 - **Rust** -- https://github.com/garethkcjones/rays, https://github.com/nya3jp/raytracing
 - **OCaml** -- https://github.com/MisakaCenter/RayTracer.ml
+- **Haskell** -- https://github.com/Viva-Lambda/rt-haskell/
 
 Ray Tracing: The Rest Of Your Life
 ===================================
 - **Rust** -- https://github.com/Dalamar42/rayt, https://github.com/nya3jp/raytracing, https://github.com/pbmtp/raytracer
+- **Haskell** -- https://github.com/Viva-Lambda/rt-haskell/

@@ -10,7 +10,7 @@ Ray Tracing in One Weekend
 - **Clojure** -- https://github.com/Clojure2D/clojure2d-examples/tree/master/src/rt_in_weekend
 - **Common Lisp** -- https://github.com/jstoddard/rtiow
 - **Cuda** -- https://github.com/rogerallen/raytracinginoneweekendincuda (blog post: https://devblogs.nvidia.com/accelerated-ray-tracing-cuda/), https://github.com/D-K-E/cuda-raytracer
-- **Go** -- https://github.com/i-am-g2/Tr
+- **Go** -- https://github.com/i-am-g2/Tr, https://github.com/DanielPettersson/solstrale
 - **Julia** -- https://github.com/claforte/RayTracingWeekend.jl
 - **Kotlin** -- https://github.com/time4tea/raytrace-in-a-weekend-kotlin
 - **OCaml** -- https://github.com/LesleyLai/ocamlpt, https://github.com/MisakaCenter/RayTracer.ml

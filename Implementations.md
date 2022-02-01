@@ -31,7 +31,7 @@ Ray Tracing in One Weekend
 Ray Tracing: The Next Week
 ===========================
 - **C** -- https://github.com/Morozov-5F/raytracing-weekend
-- **C++** -- https://github.com/define-private-public/PSRayTracing
+- **C++** -- https://github.com/define-private-public/PSRayTracing, https://github.com/TheRayTracer/Monte_Carlo
 - **CUDA** -- https://github.com/D-K-E/cuda-raytracer
 - **Rust** -- https://github.com/garethkcjones/rays, https://github.com/nya3jp/raytracing
 - **OCaml** -- https://github.com/MisakaCenter/RayTracer.ml
@@ -39,5 +39,6 @@ Ray Tracing: The Next Week
 
 Ray Tracing: The Rest Of Your Life
 ===================================
+- **C++** -- https://github.com/TheRayTracer/Monte_Carlo
 - **Rust** -- https://github.com/Dalamar42/rayt, https://github.com/nya3jp/raytracing, https://github.com/pbmtp/raytracer
 - **Haskell** -- https://github.com/Viva-Lambda/rt-haskell/

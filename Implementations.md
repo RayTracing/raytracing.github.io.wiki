@@ -12,6 +12,7 @@ Ray Tracing in One Weekend
 - **Cuda** -- https://github.com/rogerallen/raytracinginoneweekendincuda (blog post: https://devblogs.nvidia.com/accelerated-ray-tracing-cuda/), https://github.com/D-K-E/cuda-raytracer
 - **Go** -- https://github.com/i-am-g2/Tr, https://github.com/DanielPettersson/solstrale
 - **Julia** -- https://github.com/claforte/RayTracingWeekend.jl
+- **Julia** -- https://github.com/lawless-m/ShirleyRenderer.jl - competitive with C++ version, also supports multi-threads
 - **Kotlin** -- https://github.com/time4tea/raytrace-in-a-weekend-kotlin
 - **OCaml** -- https://github.com/LesleyLai/ocamlpt, https://github.com/MisakaCenter/RayTracer.ml
 - **OpenCL** -- https://github.com/D-K-E/opencl-raytracer-oneweekend

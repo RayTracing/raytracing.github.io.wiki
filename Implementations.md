@@ -7,7 +7,7 @@ Ray Tracing in One Weekend
 - **C#** -- https://github.com/ronnieholm/Ray-tracing-in-one-weekend-CSharp
 - **C** -- https://github.com/Morozov-5F/raytracing-weekend
 - **C++** -- https://github.com/define-private-public/PSRayTracing
-- **Clojure** -- https://github.com/Clojure2D/clojure2d-examples/tree/master/src/rt_in_weekend
+- **Clojure** -- https://github.com/Clojure2D/clojure2d-examples/tree/master/src/rt_in_weekend, https://github.com/Clojure2D/clojure2d-examples/tree/master/src/rt4/in_one_weekend (second approach)
 - **Common Lisp** -- https://github.com/jstoddard/rtiow
 - **Cuda** -- https://github.com/rogerallen/raytracinginoneweekendincuda (blog post: https://devblogs.nvidia.com/accelerated-ray-tracing-cuda/), https://github.com/D-K-E/cuda-raytracer
 - **Go** -- https://github.com/i-am-g2/Tr, https://github.com/DanielPettersson/solstrale
@@ -33,6 +33,7 @@ Ray Tracing: The Next Week
 ===========================
 - **C** -- https://github.com/Morozov-5F/raytracing-weekend
 - **C++** -- https://github.com/define-private-public/PSRayTracing, https://github.com/TheRayTracer/Monte_Carlo
+- **Clojure** -- https://github.com/Clojure2D/clojure2d-examples/tree/master/src/rt4/the_next_week
 - **CUDA** -- https://github.com/D-K-E/cuda-raytracer
 - **Rust** -- https://github.com/garethkcjones/rays, https://github.com/nya3jp/raytracing
 - **OCaml** -- https://github.com/MisakaCenter/RayTracer.ml

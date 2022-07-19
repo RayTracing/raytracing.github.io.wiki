@@ -28,6 +28,7 @@ Ray Tracing in One Weekend
 - **Lean 4** -- https://github.com/kmill/lean4-raytracer
 - **PHP** -- https://github.com/phpia/raytracer
 - **Haskell** -- https://github.com/Viva-Lambda/rt-haskell/
+- **Erlang** -- https://github.com/tanguyl/raytracer
 
 Ray Tracing: The Next Week
 ===========================

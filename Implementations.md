@@ -11,7 +11,7 @@ Ray Tracing in One Weekend
 - **Common Lisp** -- https://github.com/jstoddard/rtiow
 - **Cuda** -- https://github.com/rogerallen/raytracinginoneweekendincuda (blog post: https://devblogs.nvidia.com/accelerated-ray-tracing-cuda/), https://github.com/D-K-E/cuda-raytracer
 - **Go** -- https://github.com/i-am-g2/Tr, https://github.com/DanielPettersson/solstrale
-- **Java** -- https://github.com/2149495141/Ray-tracing-in-Java
+- **Java** -- https://github.com/2149495141/RayTracingInJava
 - **Julia** -- https://github.com/claforte/RayTracingWeekend.jl
 - **Julia** -- https://github.com/lawless-m/ShirleyRenderer.jl - competitive with C++ version, also supports multi-threads
 - **Kotlin** -- https://github.com/time4tea/raytrace-in-a-weekend-kotlin
@@ -38,7 +38,6 @@ Ray Tracing: The Next Week
 - **C++** -- https://github.com/define-private-public/PSRayTracing, https://github.com/TheRayTracer/Monte_Carlo
 - **Clojure** -- https://github.com/Clojure2D/clojure2d-examples/tree/master/src/rt4/the_next_week
 - **CUDA** -- https://github.com/D-K-E/cuda-raytracer
-- **Java** -- https://github.com/2149495141/Ray-tracing-in-Java
 - **Rust** -- https://github.com/garethkcjones/rays, https://github.com/nya3jp/raytracing
 - **OCaml** -- https://github.com/MisakaCenter/RayTracer.ml
 - **Haskell** -- https://github.com/Viva-Lambda/rt-haskell/

@@ -1,6 +1,3 @@
-Camera Terms
-====================================================================================================
-
 ## Camera
   - Generates all primary scene rays.
   - Uses the results to compose a rendered image.

@@ -1,7 +1,5 @@
-[[Home]]
-
-[[Implementations]]
-
-[[Platform and IDE-Specific Information]]
-
-[[Strategy]]
+- [[Home]]
+- [[Camera Terms]]
+- [[Implementations]]
+- [[Platform and IDE-Specific Information]]
+- [[Strategy]]

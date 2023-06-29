@@ -59,9 +59,11 @@
   - The distance at which geometry appears in perfect focus.
   - The distance from the projection point to the focal plane.
 
-## Defocus Radius / Defocus Angle
-  - Specified relative to the viewport center.
+## Defocus Angle
+  - Was specified as defocus diameter.
+  - Specified relative to the viewport center, around the projection point.
   - Gives the angle of the cone of rays through an image sample to approximate depth of field.
+  - 2tan(defocus angle / 2) yields _f_-stop.
 
 ## Defocus Disk
   - Aka "blur disk", "aperture"

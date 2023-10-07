@@ -7,10 +7,15 @@ Ray Tracing in One Weekend
 - **C#** -- https://github.com/ronnieholm/Ray-tracing-in-one-weekend-CSharp
 - **F#** -- https://github.com/ronnieholm/Ray-tracing-in-one-weekend-FSharp
 - **C** -- https://github.com/Morozov-5F/raytracing-weekend
-- **C++** -- https://github.com/define-private-public/PSRayTracing
+- **C++** -- 
+https://github.com/define-private-public/PSRayTracing,
+https://github.com/LiuZengqiang/RayTracingInOneWeekend
 - **Clojure** -- https://github.com/Clojure2D/clojure2d-examples/tree/master/src/rt_in_weekend, https://github.com/Clojure2D/clojure2d-examples/tree/master/src/rt4/in_one_weekend (second approach)
 - **Common Lisp** -- https://github.com/jstoddard/rtiow
-- **Cuda** -- https://github.com/rogerallen/raytracinginoneweekendincuda (blog post: https://devblogs.nvidia.com/accelerated-ray-tracing-cuda/), https://github.com/D-K-E/cuda-raytracer
+- **Cuda** -- 
+https://github.com/rogerallen/raytracinginoneweekendincuda (blog post: https://devblogs.nvidia.com/accelerated-ray-tracing-cuda/), 
+https://github.com/D-K-E/cuda-raytracer,
+https://github.com/LiuZengqiang/RayTracingInOneWeekendCUDA
 - **Go** -- https://github.com/i-am-g2/Tr, https://github.com/DanielPettersson/solstrale, https://github.com/kris-gaudel/go-tracer
 - **Java** -- https://github.com/2149495141/RayTracingInJava
 - **Julia** -- https://github.com/claforte/RayTracingWeekend.jl
@@ -39,7 +44,10 @@ https://github.com/Nelarius/weekend-raytracer-rust, https://github.com/gkmngrgn/
 Ray Tracing: The Next Week
 ===========================
 - **C** -- https://github.com/Morozov-5F/raytracing-weekend
-- **C++** -- https://github.com/define-private-public/PSRayTracing, https://github.com/TheRayTracer/Monte_Carlo
+- **C++** -- 
+https://github.com/define-private-public/PSRayTracing,
+https://github.com/TheRayTracer/Monte_Carlo,
+https://github.com/LiuZengqiang/RayTracingTheNextWeek
 - **Clojure** -- https://github.com/Clojure2D/clojure2d-examples/tree/master/src/rt4/the_next_week
 - **CUDA** -- https://github.com/D-K-E/cuda-raytracer
 - **Julia** -- https://github.com/rafaellg79/raytracing
@@ -49,6 +57,8 @@ Ray Tracing: The Next Week
 
 Ray Tracing: The Rest Of Your Life
 ===================================
-- **C++** -- https://github.com/TheRayTracer/Monte_Carlo
+- **C++** -- 
+https://github.com/TheRayTracer/Monte_Carlo,
+https://github.com/LiuZengqiang/RayTracingTheRestofYourLife
 - **Rust** -- https://github.com/Dalamar42/rayt, https://github.com/nya3jp/raytracing, https://github.com/pbmtp/raytracer
 - **Haskell** -- https://github.com/Viva-Lambda/rt-haskell/

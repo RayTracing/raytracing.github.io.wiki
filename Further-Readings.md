@@ -72,6 +72,8 @@
   - [Make it fast!](https://www.highperformancegraphics.org)
 
 
+<br />
+
 # Ray Tracing the Next Week
 ### Chapter 2: Motion Blur
   - [Introduced in 1984 by Rob Cook](https://artis.inrialpes.fr/Enseignement/TRSA/CookDistributed84.pdf)
@@ -101,4 +103,20 @@
   - [Add nonuniform densities](http://psgraphics.blogspot.com/2009/05/neat-trick-for-ray-collisions-in.html)
 
 
+<br />
+
+
 # Ray Tracing The Rest of Your Life
+
+### Chapter 2: A Simple Monte Carlo Program
+  - [Paper on how jittering changes convergence rates](http://mentallandscape.com/Papers_siggraph96.pdf)
+
+### Chapter 8: Ortho-normal bases
+  - [Quickly generate ortho-normal bases](https://orbit.dtu.dk/en/publications/building-an-orthonormal-basis-from-a-3d-unit-vector-without-norma)
+
+### Additional Resources:
+  - [Physically Based Rendering_ Pharr et al.](http://www.pbr-book.org/)
+  - [Advanced Global Illumination_, 2nd Ed, Dutre et al](https://www.amazon.com/Advanced-Global-Illumination-Philip-Dutre/dp/1568813074)
+  - [Principles of Digital Image Synthesis, Glassner](http://www.realtimerendering.com/blog/principles-of-digital-image-synthesis-now-free-for-download/)
+  - [An Introduction to Ray Tracing, Glassner](http://www.realtimerendering.com/blog/an-introduction-to-ray-tracing-is-now-free-for-download/)
+  - [Realistic Image Synthesis Using Photon Mapping, Jensen](https://www.amazon.com/Realistic-Image-Synthesis-Photon-Mapping/dp/1568811470)

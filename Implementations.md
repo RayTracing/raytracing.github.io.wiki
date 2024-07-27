@@ -46,6 +46,7 @@ Ray Tracing: The Next Week
 - **Rust** -- https://github.com/garethkcjones/rays, https://github.com/nya3jp/raytracing
 - **OCaml** -- https://github.com/MisakaCenter/RayTracer.ml
 - **Haskell** -- https://github.com/Viva-Lambda/rt-haskell/
+- **Lua** -- https://github.com/jonasgeiler/3d-raytracer-lua
 
 Ray Tracing: The Rest Of Your Life
 ===================================

@@ -30,7 +30,7 @@
   - [Composite objects using CSG methods](http://xrt.wdfiles.com/local--files/doc%3Acsg/CSG.pdf)
 
 ### Chapter 6: Surface Normals and multiple objects
-  - [Use a BVH](http://www.vadimkravcenko.com/bvh-tree-building/)
+  - [Use a BVH](https://web.archive.org/web/20160329204935/http://www.vadimkravcenko.com/bvh-tree-building/)
 
 ### Chapter 8: Antialiasing
   - Implementation in the book is called "Box filtering" ("Good enough" for most situations)

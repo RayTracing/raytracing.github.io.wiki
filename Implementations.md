@@ -43,6 +43,7 @@ Ray Tracing: The Next Week
 - **Clojure** -- https://github.com/Clojure2D/clojure2d-examples/tree/master/src/rt4/the_next_week
 - **CUDA** -- https://github.com/D-K-E/cuda-raytracer
 - **Julia** -- https://github.com/rafaellg79/raytracing
+- **Java** -- https://github.com/catfoolyou/Java-RTX
 - **Rust** -- https://github.com/garethkcjones/rays, https://github.com/nya3jp/raytracing
 - **OCaml** -- https://github.com/MisakaCenter/RayTracer.ml
 - **Haskell** -- https://github.com/Viva-Lambda/rt-haskell/

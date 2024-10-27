@@ -20,7 +20,7 @@ Ray Tracing in One Weekend
 - **OpenCL** -- https://github.com/D-K-E/opencl-raytracer-oneweekend
 - **Metal** -- https://github.com/eoinroe/MTLRaytracing
 - **Python with numpy** -- https://github.com/alfiopuglisi/raytrace_weekend_numpy (jupyter notebook: https://github.com/alfiopuglisi/raytrace_weekend_numpy/blob/master/raytrace_weekend_numpy.ipynb)
-- **Python** -- https://github.com/gkmngrgn/rayt/tree/master/rayt-python
+- **Python** -- https://github.com/gkmngrgn/rayt/tree/master/rayt-python, https://github.com/miguelvc6/torch-tracing
 - **Rayground** -- https://www.rayground.com/view/2hucHmtxldY
 - **Ruby** -- https://github.com/Tarptaeya/path_tracer
 - **Rust** -- 

@@ -30,7 +30,7 @@ https://github.com/Nelarius/weekend-raytracer-rust, https://github.com/gkmngrgn/
 - **SYCL** -- https://www.codeplay.com/portal/blogs/2020/05/19/ray-tracing-in-a-weekend-with-sycl-basic-sphere-tracing.html
 - **TypeScript** -- https://github.com/ahuth/raytrace2, https://github.com/noiron/ray-tracing-in-one-weekend-typescript
 - **Zig** -- https://github.com/Nelarius/weekend-raytracer-zig, https://github.com/Cloudssss/raytracing_in_one_weekend_zig
-- **Javascript** -- https://github.com/gurpreetsingh-exe/raytracer
+- **Javascript** -- https://github.com/gurpreetsingh-exe/raytracer, https://github.com/MarquisdeGeek/six_hour_raytracer (with live demo on https://marquisdegeek.github.io/six_hour_raytracer/)
 - **Lean 4** -- https://github.com/kmill/lean4-raytracer
 - **PHP** -- https://github.com/phpia/raytracer
 - **Haskell** -- https://github.com/Viva-Lambda/rt-haskell/

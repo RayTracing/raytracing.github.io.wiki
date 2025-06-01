@@ -12,7 +12,7 @@ Ray Tracing in One Weekend
 - **Common Lisp** -- https://github.com/jstoddard/rtiow
 - **Cuda** -- https://github.com/rogerallen/raytracinginoneweekendincuda (blog post: https://devblogs.nvidia.com/accelerated-ray-tracing-cuda/), https://github.com/D-K-E/cuda-raytracer, https://github.com/LiuZengqiang/RayTracingInOneWeekendCUDA
 - **Go** -- https://github.com/i-am-g2/Tr, https://github.com/DanielPettersson/solstrale, https://github.com/kris-gaudel/go-tracer
-- **Java** -- https://github.com/2149495141/RayTracingInJava
+- **Java** -- https://github.com/aryanbatras/JavaReflect-3D-Engine, https://github.com/2149495141/RayTracingInJava
 - **Julia** -- https://github.com/claforte/RayTracingWeekend.jl
 - **Julia** -- https://github.com/lawless-m/ShirleyRenderer.jl - competitive with C++ version, also supports multi-threads
 - **Kotlin** -- https://github.com/time4tea/raytrace-in-a-weekend-kotlin

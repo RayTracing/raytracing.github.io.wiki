@@ -10,7 +10,7 @@ Ray Tracing in One Weekend
 - **C++** -- https://github.com/define-private-public/PSRayTracing, https://github.com/LiuZengqiang/RayTracingInOneWeekend
 - **Clojure** -- https://github.com/Clojure2D/clojure2d-examples/tree/master/src/rt_in_weekend, https://github.com/Clojure2D/clojure2d-examples/tree/master/src/rt4/in_one_weekend (second approach)
 - **Common Lisp** -- https://github.com/jstoddard/rtiow
-- **Cuda** -- https://github.com/rogerallen/raytracinginoneweekendincuda (blog post: https://devblogs.nvidia.com/accelerated-ray-tracing-cuda/), https://github.com/D-K-E/cuda-raytracer, https://github.com/LiuZengqiang/RayTracingInOneWeekendCUDA
+- **Cuda** -- https://github.com/rogerallen/raytracinginoneweekendincuda (blog post: https://devblogs.nvidia.com/accelerated-ray-tracing-cuda/), https://github.com/D-K-E/cuda-raytracer, https://github.com/LiuZengqiang/RayTracingInOneWeekendCUDA, https://github.com/jilinzheng/RaytracingInCUDA
 - **Go** -- https://github.com/i-am-g2/Tr, https://github.com/DanielPettersson/solstrale, https://github.com/kris-gaudel/go-tracer
 - **Java** -- https://github.com/aryanbatras/JavaReflect-3D-Engine [With Live Interactive Mode], https://github.com/2149495141/RayTracingInJava
 - **Julia** -- https://github.com/claforte/RayTracingWeekend.jl

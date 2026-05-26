@@ -55,5 +55,6 @@ Ray Tracing: The Rest Of Your Life
 ===================================
 - **C++** -- 
 https://github.com/TheRayTracer/Monte_Carlo, https://github.com/LiuZengqiang/RayTracingTheRestofYourLife
-- **Rust** -- https://github.com/Dalamar42/rayt, https://github.com/nya3jp/raytracing, https://github.com/pbmtp/raytracer
+- **Rust** -- https://github.com/Dalamar42/rayt, https://github.com/nya3jp/raytracing, https://github.com/pbmtp/raytracer, https://github.com/takah29/ray-tracing-in-one-weekend-rust
 - **Haskell** -- https://github.com/Viva-Lambda/rt-haskell/
+- **Lean 4** -- https://github.com/takah29/ray-tracing-in-one-weekend-lean

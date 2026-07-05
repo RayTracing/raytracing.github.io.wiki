@@ -51,6 +51,7 @@ Ray Tracing: The Next Week
 - **OCaml** -- https://github.com/MisakaCenter/RayTracer.ml
 - **Haskell** -- https://github.com/Viva-Lambda/rt-haskell/
 - **Lua** -- https://github.com/jonasgeiler/3d-raytracer-lua
+- **Slang** -- https://github.com/cacti9/Ray-tracing-the-next-week-Slang-Vulkan
 
 Ray Tracing: The Rest Of Your Life
 ===================================

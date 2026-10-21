@@ -39,6 +39,7 @@ https://github.com/Nelarius/weekend-raytracer-rust, https://github.com/gkmngrgn/
 - **Haskell** -- https://github.com/Viva-Lambda/rt-haskell/
 - **Erlang** -- https://github.com/tanguyl/raytracer
 - **C** -- https://github.com/vgll49/raytracer-c
+
 Ray Tracing: The Next Week
 ===========================
 - **C** -- https://github.com/Morozov-5F/raytracing-weekend

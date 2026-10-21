@@ -6,7 +6,7 @@ Ray Tracing in One Weekend
 ===========================
 - **C#** -- https://github.com/ronnieholm/Ray-tracing-in-one-weekend-CSharp
 - **F#** -- https://github.com/ronnieholm/Ray-tracing-in-one-weekend-FSharp
-- **C** -- https://github.com/Morozov-5F/raytracing-weekend
+- **C** -- https://github.com/Morozov-5F/raytracing-weekend, https://github.com/vgll49/raytracer-c
 - **C++** -- https://github.com/define-private-public/PSRayTracing, https://github.com/LiuZengqiang/RayTracingInOneWeekend
 - **C++ (modules)** -- https://github.com/ObjectOnlyProgramming/Raytracing
 - **Clojure** -- https://github.com/Clojure2D/clojure2d-examples/tree/master/src/rt_in_weekend, https://github.com/Clojure2D/clojure2d-examples/tree/master/src/rt4/in_one_weekend (second approach)
@@ -38,7 +38,6 @@ https://github.com/Nelarius/weekend-raytracer-rust, https://github.com/gkmngrgn/
 - **PHP** -- https://github.com/phpia/raytracer
 - **Haskell** -- https://github.com/Viva-Lambda/rt-haskell/
 - **Erlang** -- https://github.com/tanguyl/raytracer
-- **C** -- https://github.com/vgll49/raytracer-c
 
 Ray Tracing: The Next Week
 ===========================
